@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeremy McGrath's Holeshot King</title>
+<meta name="claude:search" content="A one-page event pitch for a head-to-head motocross drag race hosted by a supercross legend. It covers the format, past stops at Daytona, Nashville, the Motocross of Nations and King of the Hammers, a photo reel, the riders who raced, proposed next stops like festivals and Supercross, and how a stop runs. Dark grainy page with neon yellow and pink caution tapes.">
+<meta name="description" content="Jeremy McGrath's Holeshot King: legends, one gate, first to the line. A head-to-head bracket drag race built to travel to festivals, culture events and Supercross weekends.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Michroma&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Atomic Marker";src:url("fonts/atomic-marker.woff2") format("woff2");font-display:swap}
+:root{color-scheme:dark;
+  --bg:#0b0a0d;--panel:#141217;--line:#2a2630;--ink:#f6f4f8;--ink2:#d3cfd8;--muted:#8e8896;
+  --y:#efff3a;--p:#ff2fd2;--v:#5b2cff;
+  --head:"Anton",Impact,"Arial Narrow",sans-serif;--wide:"Michroma","Archivo",system-ui,sans-serif;
+  --mark:"Atomic Marker","Marker Felt",cursive;--slab:"Roboto Slab",Georgia,serif;--sans:"Archivo",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 var(--slab);overflow-x:clip;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E")}
+a{color:inherit}
+p{margin:0;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto;position:relative;z-index:1}
+.band{position:relative;padding:clamp(48px,7vw,110px) max(5vw,18px)}
+h1,h2,h3{font-family:var(--head);font-weight:400;text-transform:uppercase;line-height:.96;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7.4vw,104px)}
+h2{font-size:clamp(42px,5.8vw,78px)}
+.kick{display:block;font-family:var(--mark);color:var(--y);text-transform:none;font-size:clamp(22px,2.4vw,34px);line-height:1;transform:rotate(-4deg);transform-origin:left bottom;margin:0 0 10px 4px}
+.y{color:var(--y)}.p{color:var(--p)}
+.o{color:transparent;-webkit-text-stroke:1.6px var(--ink)}
+.lede{font-size:clamp(17px,1.5vw,20px);color:var(--ink2);margin-top:20px;max-width:60ch}
+.lab{font:400 10.5px var(--wide);letter-spacing:.22em;text-transform:uppercase;color:var(--ink2)}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:6px;padding:8px max(5vw,18px);background:#0b0a0dee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .crest{display:flex;align-items:center;margin-right:auto;opacity:0;transition:opacity .3s}
+nav.top.show .crest{opacity:1}
+nav.top .crest img{height:30px;width:auto}
+nav.top .links{display:flex;gap:2px;overflow-x:auto}
+nav.top .links a{flex:none;text-decoration:none;font:400 10.5px var(--wide);letter-spacing:.2em;text-transform:uppercase;padding:11px 12px;color:var(--ink2);transition:background .15s,color .15s}
+nav.top .links a:hover,nav.top .links a:focus-visible{background:var(--y);color:#0b0a0d;outline:none}
+nav.top .links a.on{color:var(--y)}
+nav.top .links a.on:hover{color:#0b0a0d}
+.tog{display:none}
+@media(max-width:900px){
+  .tog{display:inline-flex;align-items:center;gap:10px;background:none;border:1px solid var(--line);color:var(--ink);font:400 10.5px var(--wide);letter-spacing:.2em;text-transform:uppercase;padding:10px 12px;cursor:pointer}
+  .tog i{width:16px;height:2px;background:currentColor;box-shadow:0 5px 0 currentColor,0 -5px 0 currentColor}
+  nav.top .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0b0a0d;border-bottom:1px solid var(--line);display:none;padding:6px max(5vw,18px) 14px}
+  nav.top.open .links{display:flex}
+  nav.top .links a{font-size:12px;padding:14px 0}
+}
+
+/* photo backdrops: faded B&W, every edge fades */
+.ph-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ph-bg img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.15);opacity:var(--op,.32);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 70%,transparent),linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(180deg,transparent,#000 22%,#000 70%,transparent),linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-composite:intersect}
+.ph-bg.right{left:auto;width:min(62%,900px)}
+.ph-bg.left{right:auto;width:min(62%,900px)}
+
+/* cover */
+header.cover{padding-top:clamp(28px,4vw,56px);min-height:min(92vh,980px);display:grid;align-content:center}
+.logo{display:block;width:min(100%,780px);height:auto;margin:0 auto;filter:drop-shadow(0 18px 40px #000c);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.logo:hover{transform:rotate(-1.5deg) scale(1.02)}
+.cover-copy{text-align:center;margin-top:clamp(24px,4vw,48px);display:grid;justify-items:center;gap:18px}
+.cover-copy h1{max-width:16ch}
+.cover-copy .lede{margin:0 auto;text-align:center}
+.tag27{font:400 11px var(--wide);letter-spacing:.32em;text-transform:uppercase;color:var(--ink)}
+.tag27 b{color:var(--p);font-weight:400;margin:0 .5em}
+
+/* tape */
+.tape{position:relative;height:clamp(96px,11vw,150px);overflow:hidden}
+.tape .stripe{position:absolute;left:-6%;right:-6%;top:50%;transform:translateY(-50%) rotate(var(--ang,-3deg));display:flex;justify-content:space-around;align-items:center;gap:.6em;padding:.34em 0;
+  background:var(--y);color:#0b0a0d;font:400 clamp(20px,2.6vw,38px)/1 var(--head);text-transform:uppercase;white-space:nowrap;box-shadow:0 10px 26px #000a}
+.tape.pk .stripe{background:var(--p)}
+.tape .stripe::before,.tape .stripe::after{content:"";position:absolute;left:0;right:0;height:9px;background:repeating-linear-gradient(-45deg,#0b0a0d 0 12px,transparent 12px 24px)}
+.tape .stripe::before{top:0}.tape .stripe::after{bottom:0}
+.tape .stripe i{font-style:normal;font-size:.55em}
+@media(max-width:720px){.tape .stripe span:nth-of-type(n+2),.tape .stripe span:nth-of-type(n+2)+i{display:none}.tape .stripe{justify-content:center;gap:1em;font-size:26px}}
+
+/* format */
+.fmt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:8px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--y) 0 12px,#0b0a0d 12px 24px) 8}
+.steps li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);transition:background .2s}
+.steps li:hover{background:linear-gradient(90deg,#efff3a14,transparent 70%)}
+.steps b{font:400 clamp(54px,5vw,72px)/.9 var(--head);color:transparent;-webkit-text-stroke:1.5px var(--y);padding-left:10px;transition:color .2s,transform .2s}
+.steps li:hover b{color:var(--y);transform:translateX(4px)}
+.steps h3{font:400 13px/1.5 var(--wide);letter-spacing:.18em;margin-bottom:6px}
+.steps p{font-size:16px;color:var(--ink2)}
+@media(max-width:900px){.fmt{grid-template-columns:minmax(0,1fr)}}
+.surf{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.surf span{font:400 11px var(--wide);letter-spacing:.2em;text-transform:uppercase;padding:10px 14px;border:1px solid var(--line);transition:all .15s}
+.surf span:hover{border-color:var(--p);color:var(--p)}
+
+/* stat strip */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(36px,4vw,56px);border-top:4px solid var(--y);border-bottom:1px solid var(--line)}
+.strip div{padding:24px 22px 22px;display:grid;gap:8px;border-right:1px solid var(--line)}
+.strip div:first-child{padding-left:0}.strip div:last-child{border-right:0}
+.strip b{font:700 clamp(42px,5.2vw,76px)/.95 var(--sans);letter-spacing:-.035em;color:var(--y);font-variant-numeric:tabular-nums}
+.strip div:nth-child(2) b{color:var(--p)}
+.strip div:nth-child(n+3) b{color:var(--ink)}
+@media(max-width:900px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(2){border-right:0}.strip div:nth-child(3){padding-left:0}.strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* event cards (trading-card style) */
+.cards{list-style:none;margin:clamp(32px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+.ev{position:relative;display:flex;flex-direction:column;height:100%;background:#100e13;border:1px solid var(--line);overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s}
+.ev:hover{transform:translateY(-5px);border-color:var(--y);box-shadow:0 0 0 1px var(--y),0 20px 44px #000c}
+.ev-ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:linear-gradient(160deg,#1d1a22,#0b0a0d)}
+.ev-ph img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.2) brightness(.9);transition:filter .35s,transform .6s}
+.ev:hover .ev-ph img{filter:none;transform:scale(1.05)}
+.ev-ph .crown{position:absolute;inset:18% 18% 30%;width:64%;height:auto;object-fit:contain;filter:none!important;opacity:.9;transform:rotate(-8deg)!important}
+.ev:hover .ev-ph .crown{transform:rotate(0) scale(1.06)!important}
+.ev-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 40%,#000e 100%)}
+.ev-no{position:absolute;top:16px;left:0;z-index:2;background:#0b0a0d;color:var(--y);font:400 11px var(--wide);letter-spacing:.2em;padding:7px 10px 7px 14px}
+.ev-tag{position:absolute;top:16px;right:-6px;z-index:2;background:var(--p);color:#0b0a0d;font:700 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:6px 16px 6px 10px;transform:rotate(3deg);transition:transform .2s}
+.ev:hover .ev-tag{transform:rotate(0) translateX(-4px)}
+.ev-name{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 18px 14px}
+.ev-name h3{font-size:clamp(30px,2.6vw,40px);line-height:.95}
+.ev-name .lab{color:var(--y);margin-top:8px;display:block}
+.ev-win{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 18px 12px;border-top:4px solid var(--y);background:#0b0a0d}
+.ev-win span{font:400 9.5px var(--wide);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.ev-win b{font:700 20px var(--sans);letter-spacing:-.01em;text-align:right}
+.ev-body{padding:16px 18px 20px;display:grid;gap:10px;align-content:start}
+.ev-body p{font-size:16px;line-height:1.55;color:var(--ink2)}
+.ev-body .src{font:500 12px var(--sans);color:var(--muted)}
+.ev-body .src a{color:var(--muted)}.ev-body .src a:hover{color:var(--y)}
+
+/* legends */
+.legends{list-style:none;margin:clamp(30px,4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.legends li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:16px 18px 16px 0;border-bottom:1px solid var(--line);transition:background .2s,padding .2s}
+.legends li:hover{background:linear-gradient(90deg,#ff2fd21a,transparent 80%);padding-left:12px}
+.legends b{font:400 clamp(22px,2.2vw,30px)/1 var(--head);text-transform:uppercase}
+.legends li:hover b{color:var(--p)}
+.legends span{font:400 9.5px var(--wide);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.legends li.king b{color:var(--y)}
+@media(max-width:900px){.legends{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.legends{grid-template-columns:1fr}}
+
+/* next stops */
+.stops{list-style:none;margin:clamp(32px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:800px){.stops{grid-template-columns:1fr}}
+.stop{position:relative;padding:28px 26px 28px;background:#100e13;border:1px solid var(--line);display:grid;gap:14px;align-content:start;overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s}
+.stop::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--c,var(--y)) 0 12px,#0b0a0d 12px 24px)}
+.stop:hover{transform:translateY(-4px);border-color:var(--c,var(--y));box-shadow:0 0 0 1px var(--c,var(--y)),0 18px 40px #000c}
+.stop-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.stop h3{font-size:clamp(34px,3.4vw,50px)}
+.stop:hover h3{color:var(--c,var(--y))}
+.stop .n{font:400 64px/.8 var(--head);color:transparent;-webkit-text-stroke:1.5px var(--c,var(--y))}
+.stop dl{margin:0;display:grid;gap:12px}
+.stop dt{font:400 10px var(--wide);letter-spacing:.2em;text-transform:uppercase;color:var(--c,var(--y));margin-bottom:2px}
+.stop dd{margin:0;font-size:16px;line-height:1.55;color:var(--ink2)}
+
+/* what a host gets */
+.gets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(30px,4vw,48px)}
+@media(max-width:1000px){.gets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gets{grid-template-columns:1fr}}
+.get{padding:24px 22px 26px;border:1px solid var(--line);background:#100e13cc;border-top:4px solid var(--c,var(--y));display:grid;gap:12px;align-content:start;transition:transform .16s,box-shadow .16s}
+.get:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--c,var(--y)),0 14px 30px #000b}
+.get .vx{font:400 11px var(--wide);letter-spacing:.2em;color:var(--c,var(--y))}
+.get h3{font-size:clamp(28px,2.4vw,34px)}
+.get p{font-size:16px;line-height:1.6;color:var(--ink2)}
+
+/* how a stop runs */
+.run{list-style:none;margin:clamp(30px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;position:relative}
+.run::before{content:"";position:absolute;left:8px;right:8px;top:7px;height:2px;background:repeating-linear-gradient(90deg,var(--y) 0 14px,transparent 14px 22px)}
+.run li{position:relative;padding-top:36px;display:grid;gap:8px;align-content:start}
+.run li::before{content:"";position:absolute;top:0;left:0;width:16px;height:16px;background:var(--y);transform:rotate(45deg);box-shadow:0 0 0 4px var(--bg),0 0 14px #efff3a99}
+.run li:last-child::before{background:var(--p);box-shadow:0 0 0 4px var(--bg),0 0 14px #ff2fd299}
+.run h3{font-size:clamp(24px,2.2vw,30px)}
+.run p{font-size:16.5px;line-height:1.55;color:var(--ink2)}
+@media(max-width:1000px){.run{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}.run::before{display:none}}
+@media(max-width:560px){.run{grid-template-columns:1fr}}
+
+
+/* photo reel */
+.gal{padding-left:0;padding-right:0}
+.gal .wrap{padding:0 max(5vw,18px)}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:clamp(28px,3vw,40px) max(5vw,18px) 18px;scrollbar-width:thin;scrollbar-color:var(--y) transparent}
+.reel figure{flex:none;margin:0;width:clamp(240px,26vw,360px);aspect-ratio:4/5;overflow:hidden;scroll-snap-align:start;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.reel figure:nth-child(even){transform:translateY(28px)}
+.reel img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.2);transition:filter .35s,transform .6s}
+.reel figure:hover{border-color:var(--p)}
+.reel figure:hover img{filter:none;transform:scale(1.05)}
+.reel{padding-bottom:46px}
+/* closer + footer */
+.closer{text-align:center;display:grid;justify-items:center;gap:6px}
+.closer .l{font:400 clamp(38px,6vw,86px)/1 var(--head);text-transform:uppercase}
+footer{position:relative;padding:clamp(56px,8vw,110px) 18px clamp(48px,6vw,80px);display:grid;justify-items:center;gap:18px;text-align:center}
+.logo-end{width:min(78vw,520px);height:auto;position:relative;z-index:1}
+footer .small{font:500 13px var(--sans);color:var(--muted);position:relative;z-index:1}
+
+/* reveal */
+@media (prefers-reduced-motion:no-preference){
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Sections">
+  <a class="crest" href="#" aria-label="Back to top"><img src="hk-logo.png" alt="" width="1097" height="480"></a>
+  <button class="tog" type="button" aria-expanded="false"><span>Menu</span><i></i></button>
+  <div class="links">
+    <a href="#format">The format</a><a href="#record">The record</a><a href="#nights">The nights</a><a href="#legends">The legends</a><a href="#next">Next stops</a><a href="#host">For hosts</a><a href="#run">How it runs</a>
+  </div>
+</nav>
+
+<header class="band cover" id="top">
+  <div class="ph-bg" aria-hidden="true" style="--op:.3"><img src="photos/bg-cover.jpg" alt="" onerror="this.parentNode.remove()"></div>
+  <div class="wrap">
+    <img class="logo rv" src="hk-logo.png" alt="Jeremy McGrath's Holeshot King" width="1097" height="480">
+    <div class="cover-copy">
+      <p class="tag27 rv" style="--d:.1s">Holeshot King <b>/</b> 2027 tour</p>
+      <h1 class="rv" style="--d:.15s">Legends. One gate. <span class="y">First to the line.</span></h1>
+      <p class="lede rv" style="--d:.2s">Jeremy McGrath's Holeshot King puts the biggest names in motocross on a gate, two at a time, in front of a crowd that grew up on them. From the desert to Broadway, it's proven. Now it's ready to travel.</p>
+    </div>
+  </div>
+</header>
+
+<div class="tape" aria-hidden="true" style="--ang:-3deg"><div class="stripe"><i>♛</i><span>Two riders. One gate.</span><i>♛</i><span>Two riders. One gate.</span><i>♛</i><span>Two riders. One gate.</span><i>♛</i></div></div>
+
+<section class="band" id="format">
+  <div class="ph-bg right" aria-hidden="true" style="--op:.28"><img src="photos/bg-format.jpg" alt="" onerror="this.parentNode.remove()"></div>
+  <div class="wrap fmt">
+    <div class="rv">
+      <span class="kick">The format</span>
+      <h2>The most exciting <span class="y">ten seconds</span> in motocross.</h2>
+      <p class="lede">Every race is decided at the start. Holeshot King takes that moment, the one every fan holds their breath for, and makes it the whole show.</p>
+      <div class="surf" aria-label="Surfaces it has run on"><span>Desert</span><span>Dirt</span><span>Grass</span><span>Street</span></div>
+    </div>
+    <ol class="steps rv" style="--d:.1s">
+      <li><b>01</b><div><h3>Two riders, one gate</h3><p>Side by side on a starting gate. Gate drops, they go.</p></div></li>
+      <li><b>02</b><div><h3>First to the line</h3><p>A straight drag lane. No corners to hide in. Pure launch.</p></div></li>
+      <li><b>03</b><div><h3>Best two of three</h3><p>Head-to-head brackets. Lose twice and you're out.</p></div></li>
+      <li><b>04</b><div><h3>One king</h3><p>Last rider standing takes the crown.</p></div></li>
+    </ol>
+  </div>
+  <div class="wrap strip rv" style="--d:.15s">
+    <div><b>4</b><span class="lab">Stops since Jan 2025</span></div>
+    <div><b>90K+</b><span class="lab">Reported on Broadway</span></div>
+    <div><b>12</b><span class="lab">Legends on the gate</span></div>
+    <div><b>7×</b><span class="lab">Supercross champ hosts</span></div>
+  </div>
+</section>
+
+<div class="tape pk" aria-hidden="true" style="--ang:2.4deg"><div class="stripe"><i>♛</i><span>Get the holeshot</span><i>♛</i><span>Get the holeshot</span><i>♛</i><span>Get the holeshot</span><i>♛</i></div></div>
+
+<section class="band" id="record">
+  <div class="wrap">
+    <span class="kick rv">The record</span>
+    <h2 class="rv">Four stops. <span class="o">Four crowds.</span> <span class="y">One format.</span></h2>
+    <p class="lede rv">Every stop has been a different world: off-road, international, Bike Week, a downtown street. The gate worked every time.</p>
+    <ul class="cards">
+      <li class="rv"><article class="ev">
+        <div class="ev-ph"><img class="crown" src="crown.png" alt="" loading="lazy"><span class="ev-no">01</span><span class="ev-tag">The first</span>
+          <div class="ev-name"><h3>King of the Hammers</h3><span class="lab">Johnson Valley, CA · Jan 2025</span></div></div>
+        <div class="ev-win"><span>Setting</span><b>King of the Motos week</b></div>
+        <div class="ev-body"><p>Born in the desert. The first Holeshot King ran as a head-to-head bracket during King of the Motos weekend.</p></div>
+      </article></li>
+      <li class="rv" style="--d:.06s"><article class="ev">
+        <div class="ev-ph"><img src="photos/ev-mxon.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="ev-no">02</span><span class="ev-tag">World stage</span>
+          <div class="ev-name"><h3>Motocross of Nations</h3><span class="lab">Ironman Raceway, IN · Oct 2025</span></div></div>
+        <div class="ev-win"><span>King</span><b>Chad Reed</b></div>
+        <div class="ev-body"><p>Saturday night at the Nations. McGrath, Carmichael, Villopoto, Reed, Stanton, Ward, Emig and Bradshaw on one gate. Reed took the final by half a bike length, the only rider to beat McGrath that night.</p>
+        <p class="src"><a href="https://www.cyclenews.com/2025/10/article/reed-wins-mcgraths-holeshot-challenge/" target="_blank" rel="noopener">Cycle News</a></p></div>
+      </article></li>
+      <li class="rv" style="--d:.12s"><article class="ev">
+        <div class="ev-ph"><img src="photos/ev-daytona.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="ev-no">03</span><span class="ev-tag">Bike Week</span>
+          <div class="ev-name"><h3>Daytona</h3><span class="lab">Daytona Int'l Speedway · Feb 27, 2026</span></div></div>
+        <div class="ev-win"><span>King</span><b>Axell Hodges</b></div>
+        <div class="ev-body"><p>Opened Bike Week on the Speedway infield. Rain, wet grass, and fans who stayed anyway. Hodges beat Jeff Stanton in the final, then Pastrana and McGrath went head to head on 500cc two-strokes.</p>
+        <p class="src"><a href="https://www.cyclenews.com/2026/03/article/jeremy-mcgraths-holeshot-king-2026-recap" target="_blank" rel="noopener">Cycle News</a></p></div>
+      </article></li>
+      <li class="rv" style="--d:.18s"><article class="ev">
+        <div class="ev-ph"><img src="photos/ev-nashville.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="ev-no">04</span><span class="ev-tag">Downtown</span>
+          <div class="ev-name"><h3>Nashville</h3><span class="lab">Broadway · Apr 10, 2026</span></div></div>
+        <div class="ev-win"><span>King</span><b>Ricky Carmichael</b></div>
+        <div class="ev-body"><p>Broadway shut down under the neon the night before Supercross. A reported 90,000+ fans packed sidewalks, balconies and storefronts. Carmichael won, McGrath was second, and NBC carried the video.</p>
+        <p class="src"><a href="https://www.cyclenews.com/2026/04/article/carmichael-crowned-holeshot-king-on-broadway-street-in-nashville/" target="_blank" rel="noopener">Cycle News</a></p></div>
+      </article></li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="band gal" id="nights" aria-label="Photos from Holeshot King nights">
+  <div class="wrap"><span class="kick rv">The nights</span><h2 class="rv">This is what <span class="p">it looks like.</span></h2></div>
+  <div class="reel rv" style="--d:.1s">
+    <figure><img src="photos/g1.jpg" alt="Riders line up on Broadway, Nashville" loading="lazy"></figure>
+    <figure><img src="photos/g2.jpg" alt="A hug in the pits at the Motocross of Nations" loading="lazy"></figure>
+    <figure><img src="photos/g3.jpg" alt="A rider laughs on the bike at Daytona" loading="lazy"></figure>
+    <figure><img src="photos/g4.jpg" alt="Saluting the Broadway crowd" loading="lazy"></figure>
+    <figure><img src="photos/g5.jpg" alt="Celebrating with the crowd at the Nations" loading="lazy"></figure>
+    <figure><img src="photos/g6.jpg" alt="A launch past the Holeshot King tent at Daytona" loading="lazy"></figure>
+    <figure><img src="photos/g7.jpg" alt="Riders on Broadway before the gate" loading="lazy"></figure>
+    <figure><img src="photos/g8.jpg" alt="A young fan with a signed photo at the Nations" loading="lazy"></figure>
+    <figure><img src="photos/g9.jpg" alt="Jeremy McGrath on the Daytona infield" loading="lazy"></figure>
+    <figure><img src="photos/g10.jpg" alt="Riders in the pits at Daytona" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="band" id="legends">
+  <div class="ph-bg left" aria-hidden="true" style="--op:.26"><img src="photos/bg-legends.jpg" alt="" onerror="this.parentNode.remove()"></div>
+  <div class="wrap">
+    <span class="kick rv">The legends</span>
+    <h2 class="rv">The names fans <span class="y">grew up on.</span></h2>
+    <p class="lede rv">Hosted by Jeremy McGrath, the King of Supercross. These are the riders who have already lined up on his gate.</p>
+    <ul class="legends rv" style="--d:.1s">
+      <li class="king"><b>Jeremy McGrath</b><span>Host · The King</span></li>
+      <li><b>Ricky Carmichael</b><span>King · Nashville</span></li>
+      <li><b>Chad Reed</b><span>King · MXoN</span></li>
+      <li><b>Axell Hodges</b><span>King · Daytona</span></li>
+      <li><b>Travis Pastrana</b><span>Daytona</span></li>
+      <li><b>Jeff Stanton</b><span>3 stops</span></li>
+      <li><b>Ryan Villopoto</b><span>MXoN</span></li>
+      <li><b>Damon Bradshaw</b><span>MXoN · Daytona</span></li>
+      <li><b>Jeff Emig</b><span>MXoN</span></li>
+      <li><b>Jeff Ward</b><span>MXoN</span></li>
+      <li><b>Justin Brayton</b><span>Daytona</span></li>
+      <li><b>Ivan Tedesco</b><span>Nashville</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true" style="--ang:-2deg"><div class="stripe"><i>♛</i><span>Bring the gate</span><i>♛</i><span>Bring the gate</span><i>♛</i><span>Bring the gate</span><i>♛</i></div></div>
+
+<section class="band" id="next">
+  <div class="wrap">
+    <span class="kick rv">Next stops</span>
+    <h2 class="rv">Where the gate <span class="p">drops next.</span></h2>
+    <p class="lede rv">Holeshot King belongs wherever a big crowd already shows up. One lane, one gate, and the legends do the rest.</p>
+    <ul class="stops">
+      <li class="rv"><article class="stop" style="--c:var(--y)"><div class="stop-top"><h3>Supercross</h3><span class="n">01</span></div>
+        <dl><div><dt>Why it fits</dt><dd>Nashville proved it: take over downtown the night before the race and the whole city turns out.</dd></div>
+        <div><dt>What it looks like</dt><dd>A street or plaza takeover on race weekend, and a pre-race moment inside the stadium.</dd></div></dl></article></li>
+      <li class="rv" style="--d:.06s"><article class="stop" style="--c:var(--p)"><div class="stop-top"><h3>ComplexCon</h3><span class="n">02</span></div>
+        <dl><div><dt>Why it fits</dt><dd>Moto already lives in streetwear and sneaker culture. This puts the real thing in the middle of it.</dd></div>
+        <div><dt>What it looks like</dt><dd>A lane through the festival, collab drops on the riders, and content made for the culture crowd.</dd></div></dl></article></li>
+      <li class="rv" style="--d:.12s"><article class="stop" style="--c:var(--p)"><div class="stop-top"><h3>Stagecoach</h3><span class="n">03</span></div>
+        <dl><div><dt>Why it fits</dt><dd>Broadway is country music's home street, and 90,000+ showed up for this. Dirt bikes and country already ride together.</dd></div>
+        <div><dt>What it looks like</dt><dd>A daytime race lane between sets. Legends, a crown and a crowd that's already there.</dd></div></dl></article></li>
+      <li class="rv" style="--d:.18s"><article class="stop" style="--c:var(--y)"><div class="stop-top"><h3>Coachella</h3><span class="n">04</span></div>
+        <dl><div><dt>Why it fits</dt><dd>The biggest stage for youth culture. Ten-second races are made for phones and feeds.</dd></div>
+        <div><dt>What it looks like</dt><dd>A sunset bracket on the grounds. Short, loud and built to be filmed.</dd></div></dl></article></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="host">
+  <div class="ph-bg right" aria-hidden="true" style="--op:.28"><img src="photos/bg-host.jpg" alt="" onerror="this.parentNode.remove()"></div>
+  <div class="wrap">
+    <span class="kick rv">For hosts</span>
+    <h2 class="rv">What a host <span class="y">gets.</span></h2>
+    <div class="gets">
+      <div class="get rv" style="--c:var(--y)"><span class="vx">01</span><h3>The moment</h3><p>Legends side by side, ten seconds a run, nonstop. No dead air between heats.</p></div>
+      <div class="get rv" style="--d:.06s;--c:var(--p)"><span class="vx">02</span><h3>The crowd</h3><p>Fans who grew up on these riders, and a new crowd that's never seen a gate drop up close.</p></div>
+      <div class="get rv" style="--d:.12s;--c:var(--y)"><span class="vx">03</span><h3>The content</h3><p>Short, vertical, made for feeds. Every run is a clip. Nashville made NBC.</p></div>
+      <div class="get rv" style="--d:.18s;--c:var(--p)"><span class="vx">04</span><h3>The footprint</h3><p>One straight lane and a gate. It has run on desert, dirt, grass and a city street.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="tape pk" aria-hidden="true" style="--ang:2deg"><div class="stripe"><i>♛</i><span>Long live the king</span><i>♛</i><span>Long live the king</span><i>♛</i><span>Long live the king</span><i>♛</i></div></div>
+
+<section class="band" id="run">
+  <div class="wrap">
+    <span class="kick rv">How it runs</span>
+    <h2 class="rv">One night. <span class="o">One lane.</span> <span class="y">One king.</span></h2>
+    <ol class="run rv" style="--d:.1s">
+      <li><h3>Pick the night</h3><p>We plan around the crowd the host already has.</p></li>
+      <li><h3>Build the lane</h3><p>A straight lane and a starting gate, fit to the site.</p></li>
+      <li><h3>Line up legends</h3><p>McGrath brings the names, and the brackets get set.</p></li>
+      <li><h3>Drop the gate</h3><p>Head to head, best two of three, until one is left.</p></li>
+      <li><h3>Crown the king</h3><p>A crown, a podium and the clip that goes everywhere.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band closer">
+  <div class="wrap">
+    <p class="l rv">Everyone remembers</p>
+    <p class="l o rv" style="--d:.08s">who got</p>
+    <p class="l y rv" style="--d:.16s">the holeshot.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="ph-bg" aria-hidden="true" style="--op:.3"><img src="photos/bg-footer.jpg" alt="" onerror="this.parentNode.remove()"></div>
+  <img class="logo-end" src="hk-logo.png" alt="Jeremy McGrath's Holeshot King" width="1097" height="480" loading="lazy">
+  <p class="tag27" style="position:relative;z-index:1">Let's bring the gate <b>/</b> 2027</p>
+</footer>
+
+<script>
+(()=>{
+  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}},{rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+  const nav=document.querySelector("nav.top"),tog=nav.querySelector(".tog"),logo=document.querySelector("header .logo");
+  tog.addEventListener("click",()=>{const o=nav.classList.toggle("open");tog.setAttribute("aria-expanded",o)});
+  nav.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");tog.setAttribute("aria-expanded","false")}));
+  new IntersectionObserver(([e])=>{nav.classList.toggle("show",!e.isIntersecting)}).observe(logo);
+  const links=[...nav.querySelectorAll(".links a")];
+  const so=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}},{rootMargin:"-45% 0px -50% 0px"});
+  links.forEach(a=>{const s=document.querySelector(a.getAttribute("href"));if(s)so.observe(s)});
+})();
+</script>
+</body>
+</html>
